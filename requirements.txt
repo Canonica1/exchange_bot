@@ -1,0 +1,15 @@
+aio-pika==9.6.2
+aiormq==6.9.4
+black==26.5.1
+click==8.4.2
+idna==3.18
+multidict==6.7.1
+mypy_extensions==1.1.0
+packaging==26.2
+pamqp==3.3.0
+pathspec==1.1.1
+platformdirs==4.10.0
+propcache==0.5.2
+python-dotenv==1.2.2
+pytokens==0.4.1
+yarl==1.24.2
